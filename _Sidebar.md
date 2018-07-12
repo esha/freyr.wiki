@@ -1,6 +1,7 @@
 **Home**
 * [Home](https://github.com/esha/freyr/wiki)
-* [Getting Started](https://github.com/esha/freyr/GettingStarted)
+* [Getting Started](https://github.com/esha/freyr/Getting-Started)
+
 **Services**
 * [FoodEditService](https://github.com/esha/freyr/wiki/FoodEditService)
 * [FoodQueryService](https://github.com/esha/freyr/wiki/FoodQueryService)
