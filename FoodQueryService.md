@@ -1,0 +1,1 @@
+The FoodQueryService allows you to query your Genesis database and get information on the Foods, Units, Nutrients that are in it.
