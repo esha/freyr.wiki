@@ -1,5 +1,5 @@
+### Using FoodId
 ```cs 
-// Using FoodId
 var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodAnalysisRequest = new FoodAnalysisRequest 
 {
@@ -12,8 +12,10 @@ var foodAnalysisRequest = new FoodAnalysisRequest
     UnitId = Guid.Parse("a7df0af5-0008-0000-7484-751e8eaf05c6")
 };
 var foodAnalysisResponse = foodQueryServiceClient.GetAnalysis(foodAnalysisRequest);
+```
 
-// Using UserCode
+###  Using UserCode
+```cs
 var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodAnalysisRequest = new FoodAnalysisRequest 
 {
