@@ -1,3 +1,4 @@
+```cs 
 // Using FoodId
 var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodAnalysisRequest = new FoodAnalysisRequest 
