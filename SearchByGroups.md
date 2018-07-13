@@ -44,3 +44,17 @@ var foodsByGroupRequest = new FoodsByGroupRequest
 };
 var foodsListResponse = foodQueryServiceClient.SearchByGroup(foodsByGroupRequest);
 ```
+### Get First 10 user created Recipes in Group
+```cs
+var foodQueryServiceClient = new FoodQueryServiceClient();
+var foodsByGroupRequest = new FoodsByGroupRequest
+{
+    GroupName = "Vegan Foods",
+    FilterByPublicationStates = new [] {PublicationState.Draft, PublicationState.Published },
+    FilterByFoodTypes = new [] {FoodType.Recipe},
+    DataSourceFilter = new [] {"UserFoods"},
+    StartIndex = 1,
+    PageSize = 10
+};
+var foodsListResponse = foodQueryServiceClient.SearchByGroup(foodsByGroupRequest);
+```
