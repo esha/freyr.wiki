@@ -37,3 +37,15 @@ var foodsListRequest = new FoodsListRequest
 };
 var foodsListResponse = foodQueryServiceClient.ListFoods(foodsListRequest);
 ```
+
+### All User Created Ingredients
+```cs
+var foodQueryServiceClient = new FoodQueryServiceClient();
+var foodsListRequest = new FoodsListRequest
+{
+    FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
+    FilterByFoodTypes = new[] {FoodType.Ingredient},
+    DataSourceFilter = new[] {"UserFoods"}
+};
+var foodsListResponse = foodQueryServiceClient.ListFoods(foodsListRequest);
+```
