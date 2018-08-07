@@ -114,14 +114,9 @@ recipe.Conversions = new[]
         To = new AmountDto
         {
             Quantity = new QuantityDto() { Type = QuantityType.Double, Value = "1" },
-            UnitId = Guid.Parse("a7df0af5-001c-0000-7484-751e8eaf05c6") // bowl
+            UnitId = Guid.Parse("a7df0af5-001f-0000-7484-751e8eaf05c6") // Serving
         },
     }
-};
-recipe.DefiningAmount = new AmountDto 
-{
-    Quantity = new QuantityDto() { Type = QuantityType.Double, Value = "100" },
-    UnitId = Guid.Parse("a7df0af5-0008-0000-7484-751e8eaf05c6")
 };
 recipe.Items = new[] {new FoodItemDto
 {
