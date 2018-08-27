@@ -64,7 +64,7 @@ var foodsByModifiedDateRangeRequest = new FoodsByModifiedDateRangeRequest
     End = new XmlDateTimeOffset { DateTime = new DateTime(2017, 12, 31), UtcOffsetInMinutes = 0 },
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
     FilterByFoodTypes = new[] { FoodType.Ingredient },
-    DataSourceFilter = new[] {"UserFoods"},
+    DataSourceFilter = new[] {DataSources.UserFoods},
     StartIndex = 1,
     PageSize = 10
 };
