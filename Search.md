@@ -36,7 +36,7 @@ var foodsSearchRequest = new FoodsSearchRequest
 {
     SearchText = "Oats",
     FilterByFoodTypes = new[] {FoodType.Recipe},
-    DataSourceFilter = new [] {"UserFoods"},
+    DataSourceFilter = new [] {DataSources.UserFoods},
     StartIndex = 1,
     PageSize = 10
 };
