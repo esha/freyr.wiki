@@ -3,7 +3,7 @@
 var foodEditServiceClient = new FoodEditServiceClient();
 
 var ingredient = new IngredientDto();
-ingredient.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Ingredient1" } };
+ingredient.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Ingredient" } };
 ingredient.CommonName = new[] { new GlobalString() { Language = "en-US", Value = "Ingredient" } };
 ingredient.UserCode = "1414-3";
 ingredient.Description = new[] { new GlobalString() { Language = "en-US", Value = "Description" } };
