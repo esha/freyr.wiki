@@ -11,7 +11,6 @@
 * [ListFoodUserCodes](https://github.com/esha/freyr/wiki/ListFoodUserCodes)
 * [ListGroups](https://github.com/esha/freyr/wiki/ListGroups)
 * [ListNutrients](https://github.com/esha/freyr/wiki/ListNutrients)
-* [ListFoods](https://github.com/esha/freyr/wiki/ListFoods)
 * [ListRecommendationProfiles](https://github.com/esha/freyr/wiki/ListRecommendationProfiles)
 * [ListUnits](https://github.com/esha/freyr/wiki/ListUnits)
 * [Search](https://github.com/esha/freyr/wiki/Search)
