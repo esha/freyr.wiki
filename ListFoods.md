@@ -45,7 +45,7 @@ var foodsListRequest = new FoodsListRequest
 {
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
     FilterByFoodTypes = new[] {FoodType.Ingredient},
-    DataSourceFilter = new[] {"UserFoods"}
+    DataSourceFilter = new[] {DataSources.UserFoods}
 };
 var foodsListResponse = foodQueryServiceClient.ListFoods(foodsListRequest);
 ```
