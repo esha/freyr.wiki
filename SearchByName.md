@@ -49,7 +49,7 @@ var foodsByNameRequest = new FoodsByNameRequest
     FoodName = "Pizza",
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
     FilterByFoodTypes = new[] { FoodType.Recipe },
-    DataSourceFilter = new [] {"UserFoods"},
+    DataSourceFilter = new [] {DataSources.UserFoods},
     StartIndex = 1,
     PageSize =  10
 };
