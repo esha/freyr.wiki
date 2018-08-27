@@ -2,7 +2,7 @@
 ```cs
 var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsListResponse = foodQueryServiceClient.ListFoods(new FoodsListRequest());
-```cs
+```
 
 ### All Foods
 ```cs
