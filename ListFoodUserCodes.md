@@ -38,14 +38,14 @@ var foodUserCodesListRequest = new FoodUserCodesListRequest
 var foodUserCodesListResponse = foodQueryServiceClient.ListFoodUserCodes(foodUserCodesListRequest);
 ```
 
-### All UserCreated Ingredients User Codes
+### All User Created Ingredients User Codes
 ```cs
 var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodUserCodesListRequest = new FoodUserCodesListRequest
 {
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
     FilterByFoodTypes = new[] {FoodType.Ingredient},
-    DataSourceFilter = new[] {"UserFoods"}
+    DataSourceFilter = new[] {DataSources.UserFoods}
 };
 var foodUserCodesListResponse = foodQueryServiceClient.ListFoodUserCodes(foodUserCodesListRequest);
 ```
