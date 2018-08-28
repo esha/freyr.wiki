@@ -1,6 +1,6 @@
 ### Getting Started with the Genesis API C# Client Library
 
-1. Import the Nuget Package 
+1. Import the [Nuget Package](https://www.nuget.org/packages/Esha.Genesis.Services.Client) to your project
 2. Add the following to your projects app.config
 ```xml
 <system.serviceModel>
