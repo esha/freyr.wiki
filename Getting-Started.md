@@ -1,7 +1,7 @@
 ### Getting Started with the Genesis API C# Client Library
 
 1. Import the Nuget Package 
-2. Add the following to your projects app.config for you project
+2. Add the following to your projects app.config
 ```xml
 <system.serviceModel>
     <bindings>
