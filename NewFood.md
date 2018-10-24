@@ -6,7 +6,6 @@ var ingredient = new IngredientDto();
 ingredient.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Ingredient" } };
 ingredient.CommonName = new[] { new GlobalString() { Language = "en-US", Value = "Ingredient" } };
 ingredient.UserCode = "1414-3";
-ingredient.Description = new[] { new GlobalString() { Language = "en-US", Value = "Description" } };
 ingredient.UsdaCode = 1234;
 
 ingredient.Created = new XmlDateTimeOffset
@@ -94,8 +93,6 @@ var recipe = new RecipeDto();
 recipe.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Recipe" } };
 recipe.CommonName = new[] { new GlobalString() { Language = "en-US", Value = "Recipe" } };
 recipe.UserCode = "1414-3";
-recipe.Description = new[] { new GlobalString() { Language = "en-US", Value = "Description" } };
-recipe.UsdaCode = 1234;
 
 recipe.Created = new XmlDateTimeOffset
 {
