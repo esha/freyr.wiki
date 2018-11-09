@@ -1,12 +1,10 @@
 ### Get All Published Foods
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsListResponse = foodQueryServiceClient.SearchByModifiedDateRange( new FoodsByModifiedDateRangeRequest());
 ```
 
 ### Get All Published Foods Modified Between two Dates
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByModifiedDateRangeRequest = new FoodsByModifiedDateRangeRequest
 {
     Start = new XmlDateTimeOffset { DateTime = new DateTime(2017, 1, 1), UtcOffsetInMinutes = 0},
@@ -17,7 +15,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByModifiedDateRange(foodsBy
 
 ### Get All Foods Modified Between two Dates
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByModifiedDateRangeRequest = new FoodsByModifiedDateRangeRequest
 {
     Start = new XmlDateTimeOffset { DateTime = new DateTime(2017, 1, 1), UtcOffsetInMinutes = 0},
@@ -29,7 +26,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByModifiedDateRange(foodsBy
 
 ### All Ingredients Modified Between two Dates
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByModifiedDateRangeRequest = new FoodsByModifiedDateRangeRequest
 {
     Start = new XmlDateTimeOffset { DateTime = new DateTime(2017, 1, 1), UtcOffsetInMinutes = 0},
@@ -42,7 +38,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByModifiedDateRange(foodsBy
 
 ### First 10 Ingredients Modified Between two Dates
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByModifiedDateRangeRequest = new FoodsByModifiedDateRangeRequest
 {
     Start = new XmlDateTimeOffset { DateTime = new DateTime(2017, 1, 1), UtcOffsetInMinutes = 0},
@@ -57,7 +52,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByModifiedDateRange(foodsBy
 
 ### First 10 user created Ingredients Modified Between two Dates
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByModifiedDateRangeRequest = new FoodsByModifiedDateRangeRequest
 {
     Start = new XmlDateTimeOffset { DateTime = new DateTime(2017, 1, 1), UtcOffsetInMinutes = 0},
