@@ -1,6 +1,5 @@
 ### Get All Published Foods in Group
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByGroupRequest = new FoodsByGroupRequest
 {
     GroupName = "Vegan Foods"
@@ -10,7 +9,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByGroup(foodsByGroupRequest
 
 ### Get All Foods in Group
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByGroupRequest = new FoodsByGroupRequest
 {
     GroupName = "Vegan Foods",
@@ -21,7 +19,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByGroup(foodsByGroupRequest
 
 ### Get All Recipes in Group
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByGroupRequest = new FoodsByGroupRequest
 {
     GroupName = "Vegan Foods",
@@ -33,7 +30,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByGroup(foodsByGroupRequest
 
 ### Get First 10 Recipes in Group
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByGroupRequest = new FoodsByGroupRequest
 {
     GroupName = "Vegan Foods",
@@ -46,7 +42,6 @@ var foodsListResponse = foodQueryServiceClient.SearchByGroup(foodsByGroupRequest
 ```
 ### Get First 10 user created Recipes in Group
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodsByGroupRequest = new FoodsByGroupRequest
 {
     GroupName = "Vegan Foods",
