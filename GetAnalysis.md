@@ -1,13 +1,5 @@
-
-
-
-
-
-
-
 ### Using FoodId
 ```cs 
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodAnalysisRequest = new FoodAnalysisRequest 
 {
     FoodId = Guid.Parse("d6e1c25c-45ea-00e3-575f-443582096cec"),
@@ -23,7 +15,6 @@ var foodAnalysisResponse = foodQueryServiceClient.GetAnalysis(foodAnalysisReques
 
 ###  Using UserCode
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodAnalysisRequest = new FoodAnalysisRequest 
 {
     UserCode = "1414-2",
