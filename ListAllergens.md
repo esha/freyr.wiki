@@ -1,6 +1,5 @@
 ### All Allergens
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var allergenListResponse = foodQueryServiceClient.ListAllergens(new AllergenListRequest());
 ```
 
