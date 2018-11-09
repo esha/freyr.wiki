@@ -5,7 +5,6 @@ var allergenListResponse = foodQueryServiceClient.ListAllergens(new AllergenList
 
 ### First 10 Allergens
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var allergenListRequest = new AllergenListRequest
 {
     StartIndex = 1,
