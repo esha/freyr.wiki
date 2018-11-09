@@ -1,12 +1,10 @@
 ### All Published Foods User Codes
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodUserCodesListResponse = foodQueryServiceClient.ListFoodUserCodes(new FoodUserCodesListRequest());
 ```
 
 ### All Foods User Codes
 ```cs 
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodUserCodesListRequest = new FoodUserCodesListRequest
 {
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published }
@@ -16,7 +14,6 @@ var foodUserCodesListResponse = foodQueryServiceClient.ListFoodUserCodes(foodUse
 
 ### All Ingredients User Codes 
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodUserCodesListRequest = new FoodUserCodesListRequest
 {
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
@@ -27,7 +24,6 @@ var foodUserCodesListResponse = foodQueryServiceClient.ListFoodUserCodes(foodUse
 
 ### First 10 Ingredients User Codes
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodUserCodesListRequest = new FoodUserCodesListRequest
 {
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
@@ -40,7 +36,6 @@ var foodUserCodesListResponse = foodQueryServiceClient.ListFoodUserCodes(foodUse
 
 ### All User Created Ingredients User Codes
 ```cs
-var foodQueryServiceClient = new FoodQueryServiceClient();
 var foodUserCodesListRequest = new FoodUserCodesListRequest
 {
     FilterByPublicationStates = new[] { PublicationState.Draft, PublicationState.Published },
