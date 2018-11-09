@@ -1,7 +1,8 @@
 ### Getting Started with the Genesis API C# Client Library
 
-1. Import the [Nuget Package](https://www.nuget.org/packages/Esha.Genesis.Services.Client) to your project
-2. Add the following to your projects app.config
+1\. Import the [Nuget Package](https://www.nuget.org/packages/Esha.Genesis.Services.Client) to your project
+
+2a. **If using an on premises API** Add the following to your projects app.config
 ```xml
 <system.serviceModel>
     <bindings>
@@ -40,5 +41,23 @@
     </client>
 </system.serviceModel>
 ```
-3) Visit our pages on the services: [FoodEditService](https://github.com/esha/freyr/wiki/FoodEditService), [FoodQueryService](https://github.com/esha/freyr/wiki/FoodQueryService),
+2b. **If using Esha Cloud API** Create your clients as follows
+```cs 
+var binding = new WSHttpBinding();
+binding.SendTimeout = new TimeSpan(0,1,15);
+binding.Security.Mode = SecurityMode.Transport;
+binding.Security.Transport.ClientCredentialType = HttpClientCredentialType.Basic;
+
+var endpointAdress = new EndpointAddress("https://api.eshacloud.com:<custnumber>/SOAP/FoodQueryService.svc");
+
+using (var client = new FoodQueryServiceClient(binding, endpointAdress))
+{
+	client.ClientCredentials.UserName.UserName = "username@eshacloud";
+	client.ClientCredentials.UserName.Password = "password";
+	
+	// Add User Code Here
+}
+```
+
+3\. Visit our pages on the services: [FoodEditService](https://github.com/esha/freyr/wiki/FoodEditService), [FoodQueryService](https://github.com/esha/freyr/wiki/FoodQueryService),
 [LabelImageService](https://github.com/esha/freyr/wiki/LabelImageService) to see how to use the clients.
