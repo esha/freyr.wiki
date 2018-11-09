@@ -1,7 +1,5 @@
 ### Ingredient
 ```cs
-var foodEditServiceClient = new FoodEditServiceClient();
-
 var ingredient = new IngredientDto();
 ingredient.Id = Guid.Parse("d6e1c25c-45ea-00e3-575f-443582096cec");  // Existing Item in Database
 ingredient.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Ingredient1" } };
@@ -85,8 +83,6 @@ var updateFoodResponse = foodEditServiceClient.UpdateFood(updateFoodRequest);
 
 ### Recipe
 ```cs
-var foodEditServiceClient = new FoodEditServiceClient();
-
 var recipe = new RecipeDto();
 recipe.Id = Guid.Parse("d6e1c25c-45ea-00e3-575f-443582096cec");  // Existing Item in Database
 recipe.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Recipe" } };
