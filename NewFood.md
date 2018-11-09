@@ -1,7 +1,5 @@
 ### Ingredient
 ```cs
-var foodEditServiceClient = new FoodEditServiceClient();
-
 var ingredient = new IngredientDto();
 ingredient.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Ingredient" } };
 ingredient.CommonName = new[] { new GlobalString() { Language = "en-US", Value = "Ingredient" } };
@@ -87,8 +85,6 @@ var newFoodResponse = foodEditServiceClient.NewFood(newFoodRequest);
 
 ### Recipe
 ```cs
-var foodEditServiceClient = new FoodEditServiceClient();
-
 var recipe = new RecipeDto();
 recipe.Name = new [] { new GlobalString() { Language = "en-US", Value = "New Recipe" } };
 recipe.CommonName = new[] { new GlobalString() { Language = "en-US", Value = "Recipe" } };
