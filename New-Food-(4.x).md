@@ -186,7 +186,7 @@ var recipeEdit = new RecipeEditDto
     LabelProfile = null,
     EditDetails = new EditDetailsDto()
     {
-        EditMessage = "Creating New Ingredient",
+        EditMessage = "Creating New Recipe",
         EditCaller = new EditCallerDto
         {
             Name = "Our PLM System"
@@ -246,7 +246,7 @@ var compositeIngredientEdit = new CompositeIngredientEditDto
     CompositeIngredient = compositeIngredient,
     EditDetails = new EditDetailsDto()
     {
-        EditMessage = "Creating New Ingredient",
+        EditMessage = "Creating New Composite Ingredient",
         EditCaller = new EditCallerDto
         {
             Name = "Our PLM System"
