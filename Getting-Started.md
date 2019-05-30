@@ -61,4 +61,4 @@ using (var client = new FoodQueryServiceClient(binding, endpointAdress))
 ```
 
 4\. Visit our pages on the services: [FoodEditService](https://github.com/esha/freyr/wiki/FoodEditService), [FoodQueryService](https://github.com/esha/freyr/wiki/FoodQueryService),
-[LabelImageService](https://github.com/esha/freyr/wiki/LabelImageService) to see how to use the clients.
+[LabelImageService](https://github.com/esha/freyr/wiki/LabelImageService), [FoodBuilderService](https://github.com/esha/freyr/wiki/FoodBuilderService) to see how to use the clients.
