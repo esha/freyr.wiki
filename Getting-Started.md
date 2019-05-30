@@ -1,7 +1,7 @@
 ### Getting Started with the Genesis API C# Client Library
 1\. Choose the correct package version based on the [API Compatibility Chart](https://github.com/esha/freyr/wiki/API-Compatibility-Chart)
 
-2\. Import the [Nuget Package](https://www.nuget.org/packages/Esha.Genesis.Services.Client) to your project
+2\. Import the correct [Nuget Package](https://www.nuget.org/packages/Esha.Genesis.Services.Client) to your project
 
 3a. **If using an on premises API** Add the following to your projects app.config
 ```xml
