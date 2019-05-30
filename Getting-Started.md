@@ -1,8 +1,9 @@
 ### Getting Started with the Genesis API C# Client Library
+1\. Choose the correct package version based on the [API Compatibility Chart](https://github.com/esha/freyr/wiki/API-Compatibility-Chart)
 
-1\. Import the [Nuget Package](https://www.nuget.org/packages/Esha.Genesis.Services.Client) to your project
+2\. Import the [Nuget Package](https://www.nuget.org/packages/Esha.Genesis.Services.Client) to your project
 
-2a. **If using an on premises API** Add the following to your projects app.config
+3a. **If using an on premises API** Add the following to your projects app.config
 ```xml
 <system.serviceModel>
     <bindings>
@@ -41,7 +42,7 @@
     </client>
 </system.serviceModel>
 ```
-2b. **If using Esha Cloud API** Create your clients as follows
+3b. **If using Esha Cloud API** Create your clients as follows
 ```cs 
 var binding = new WSHttpBinding();
 binding.SendTimeout = new TimeSpan(0,1,15);
