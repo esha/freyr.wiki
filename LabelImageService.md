@@ -6,3 +6,4 @@
 * [GetLabelImage](https://github.com/esha/freyr/wiki/GetLabelImage)
 * [GetLabelImageByFoodId](https://github.com/esha/freyr/wiki/GetLabelImageByFoodId)
 * [GetLabelImageByUserCode](https://github.com/esha/freyr/wiki/GetLabelImageByUserCode)
+* [GetLabelImageForFood](https://github.com/esha/freyr/wiki/GetLabelImageForFood)
