@@ -39,6 +39,10 @@
                   binding="wsHttpBinding" bindingConfiguration="WSHttpBinding_ILabelImageService"
                   contract="Esha.Genesis.Services.Client.ILabelImageService"
                   name="WSHttpBinding_ILabelImageService" />
+        <endpoint address="http://localhost:80/soap/FoodBuilderService.svc"
+                  binding="wsHttpBinding" bindingConfiguration="WSHttpBinding_IFoodBuilderService"
+                  contract="Esha.Genesis.Services.Client.IFoodBuilderService"
+                  name="WSHttpBinding_IFoodBuilderService" />
     </client>
 </system.serviceModel>
 ```
