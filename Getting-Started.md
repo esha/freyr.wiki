@@ -24,6 +24,11 @@
                      maxBufferPoolSize="20000000">
                 <security mode="None" />
             </binding>
+            <binding name="WSHttpBinding_IFoodBuilderService"
+                     maxReceivedMessageSize="20000000"
+                     maxBufferPoolSize="20000000">
+                <security mode="None" />
+            </binding>
         </wsHttpBinding>
     </bindings>
     <client>
